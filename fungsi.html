@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Fungsi - PAS Math Lab XI</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="fungsi">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">∑</span><span>PAS Math Lab XI</span></a>
+    <nav class="top-nav" aria-label="Navigasi bab">
+      <a href="vektor.html">Vektor</a>
+      <a href="trigonometri.html">Trigonometri</a>
+      <a class="active" href="fungsi.html">Fungsi</a>
+      <a href="limit.html">Limit</a>
+      <a href="soal.html">Bank Soal</a>
+    </nav>
+  </header>
+
+  <main class="lesson-layout">
+    <aside class="lesson-sidebar">
+      <a href="#domain">Domain</a>
+      <a href="#grafik">Grafik</a>
+      <a href="#piecewise">Sepotong</a>
+      <a href="#model">Model</a>
+      <a href="#cek">Cek cepat</a>
+    </aside>
+
+    <section class="lesson-content">
+      <div class="page-head">
+        <p class="eyebrow">Bab 3</p>
+        <h1>Fungsi: jangan cuma hitung y, baca juga syarat x.</h1>
+        <p>Bagian fungsi punya porsi besar di kisi-kisi. Kuncinya domain, bentuk grafik, dan konteks cerita.</p>
+      </div>
+
+      <section id="domain" class="learn-block">
+        <h2>Domain detector</h2>
+        <div class="concept-grid">
+          <article class="concept-card">
+            <h3>Rasional</h3>
+            <p class="math-line">f(x)=P(x)/Q(x), Q(x) ≠ 0</p>
+            <p>Penyebut tidak boleh nol. Faktor yang dicoret tetap meninggalkan lubang.</p>
+          </article>
+          <article class="concept-card">
+            <h3>Irasional</h3>
+            <p class="math-line">√g(x) berarti g(x) ≥ 0</p>
+            <p>Jika akar ada di penyebut, syaratnya menjadi g(x) &gt; 0.</p>
+          </article>
+          <article class="concept-card">
+            <h3>Logaritma</h3>
+            <p class="math-line">log<sub>a</sub> b: a &gt; 0, a ≠ 1, b &gt; 0</p>
+            <p>Setiap isi log harus positif sebelum dan sesudah menyelesaikan soal.</p>
+          </article>
+          <article class="concept-card">
+            <h3>Harga mutlak</h3>
+            <p class="math-line">|g(x)| = g(x) jika g(x) ≥ 0, dan −g(x) jika g(x) &lt; 0</p>
+            <p>Titik patah grafik terjadi saat isi mutlak sama dengan nol.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="grafik" class="learn-block split-block">
+        <div>
+          <p class="eyebrow">Graph explorer</p>
+          <h2>Pilih bentuk fungsi dan lihat sifatnya</h2>
+          <div class="inline-controls">
+            <select id="functionType" aria-label="Jenis fungsi">
+              <option value="rational">Rasional: (x²−1)/(x−1)</option>
+              <option value="root">Akar: √(x+3)</option>
+              <option value="absolute">Mutlak: |x−2|−1</option>
+              <option value="exponential">Eksponen: 2ˣ</option>
+              <option value="log">Logaritma: log₂(x)</option>
+            </select>
+          </div>
+          <div class="readout-grid" id="functionReadout"></div>
+        </div>
+        <div class="canvas-panel">
+          <canvas id="functionCanvas" width="680" height="520"></canvas>
+        </div>
+      </section>
+
+      <section id="piecewise" class="learn-block split-block reverse">
+        <div class="canvas-panel">
+          <canvas id="pieceCanvas" width="680" height="420"></canvas>
+        </div>
+        <div>
+          <p class="eyebrow">Fungsi sepotong</p>
+          <h2>Nilai, limit, dan kontinu di titik sambung</h2>
+          <p class="math-line">f(x)=x+1 untuk x&lt;1, dan f(x)=k−x untuk x≥1</p>
+          <label class="wide-slider">k = <span id="pieceKLabel">3</span>
+            <input id="pieceK" type="range" min="-2" max="7" value="3">
+          </label>
+          <p id="pieceReadout" class="result-box"></p>
+        </div>
+      </section>
+
+      <section id="model" class="learn-block">
+        <h2>Memilih model dari soal cerita</h2>
+        <div class="formula-table">
+          <div><strong>Bertambah tetap</strong><span>Linear: f(x)=ax+b</span></div>
+          <div><strong>Luas, parabola, maksimum</strong><span>Kuadrat</span></div>
+          <div><strong>Pertumbuhan persentase</strong><span>Eksponen naik</span></div>
+          <div><strong>Peluruhan atau sisa zat</strong><span>Eksponen turun</span></div>
+          <div><strong>Rata-rata atau biaya per unit</strong><span>Rasional</span></div>
+          <div><strong>Tarif bertingkat</strong><span>Fungsi sepotong</span></div>
+        </div>
+      </section>
+
+      <section id="cek" class="learn-block">
+        <h2>Cek cepat fungsi</h2>
+        <div class="check-grid">
+          <label><input type="checkbox"> Penyebut tidak nol.</label>
+          <label><input type="checkbox"> Isi akar genap tidak negatif.</label>
+          <label><input type="checkbox"> Isi log positif.</label>
+          <label><input type="checkbox"> Fungsi sepotong dibaca sesuai interval.</label>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

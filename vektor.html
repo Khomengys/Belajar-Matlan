@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Vektor - PAS Math Lab XI</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="vektor">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">∑</span><span>PAS Math Lab XI</span></a>
+    <nav class="top-nav" aria-label="Navigasi bab">
+      <a class="active" href="vektor.html">Vektor</a>
+      <a href="trigonometri.html">Trigonometri</a>
+      <a href="fungsi.html">Fungsi</a>
+      <a href="limit.html">Limit</a>
+      <a href="soal.html">Bank Soal</a>
+    </nav>
+  </header>
+
+  <main class="lesson-layout">
+    <aside class="lesson-sidebar">
+      <a href="#konsep">Konsep</a>
+      <a href="#simulasi">Simulasi</a>
+      <a href="#kolinear">Kolinear</a>
+      <a href="#proyeksi">Proyeksi</a>
+      <a href="#cek">Cek cepat</a>
+    </aside>
+
+    <section class="lesson-content">
+      <div class="page-head">
+        <p class="eyebrow">Bab 1</p>
+        <h1>Vektor: arah, panjang, sudut, dan bayangan proyeksi.</h1>
+        <p>Kalau komponen sudah rapi, hampir semua soal vektor berubah jadi hitungan kecil.</p>
+      </div>
+
+      <section id="konsep" class="learn-block">
+        <h2>Rumus dasar yang harus otomatis kebaca</h2>
+        <div class="concept-grid">
+          <article class="concept-card">
+            <h3>Panjang vektor</h3>
+            <p class="math-line">|a| = √(a₁² + a₂² + a₃²)</p>
+            <p>Panjang selalu tidak negatif. Vektor satuan searah a adalah a dibagi panjangnya.</p>
+          </article>
+          <article class="concept-card">
+            <h3>Vektor dari titik</h3>
+            <p class="math-line">AB = B − A = (x₂−x₁, y₂−y₁, z₂−z₁)</p>
+            <p>Sudut ABC memakai BA dan BC, karena B adalah titik sudut.</p>
+          </article>
+          <article class="concept-card">
+            <h3>Dot product</h3>
+            <p class="math-line">a · b = a₁b₁ + a₂b₂ + a₃b₃ = |a||b| cos θ</p>
+            <p>Dot product nol berarti tegak lurus. Positif berarti sudut lancip, negatif berarti tumpul.</p>
+          </article>
+          <article class="concept-card">
+            <h3>Titik bagi</h3>
+            <p class="math-line">Jika AP:PB = m:n, maka P = (nA + mB)/(m+n)</p>
+            <p>Koefisien A dan B terlihat terbalik. Ini jebakan klasik.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="simulasi" class="learn-block split-block">
+        <div>
+          <p class="eyebrow">Simulasi utama</p>
+          <h2>Geser komponen vektor dan lihat sudutnya berubah</h2>
+          <p>Canvas ini menggambar a, b, a+b, dan proyeksi a pada b. Coba buat a · b = 0 untuk melihat sudut 90°.</p>
+          <div class="control-grid">
+            <label>aₓ <input id="vecAx" type="range" min="-8" max="8" value="5"></label>
+            <label>aᵧ <input id="vecAy" type="range" min="-8" max="8" value="3"></label>
+            <label>bₓ <input id="vecBx" type="range" min="-8" max="8" value="4"></label>
+            <label>bᵧ <input id="vecBy" type="range" min="-8" max="8" value="-2"></label>
+          </div>
+          <div class="readout-grid" id="vectorReadout"></div>
+        </div>
+        <div class="canvas-panel">
+          <canvas id="vectorCanvas" width="680" height="520"></canvas>
+        </div>
+      </section>
+
+      <section id="kolinear" class="learn-block">
+        <h2>Kolinear itu bukan sama komponen, tetapi sama rasio</h2>
+        <div class="two-col">
+          <div>
+            <p class="math-line">a segaris dengan b jika a = k b</p>
+            <ol class="clean-list">
+              <li>Buat dua vektor, misalnya AB dan BC.</li>
+              <li>Cek apakah semua komponen punya faktor pengali yang sama.</li>
+              <li>Jika ada parameter, samakan rasio komponen untuk membuat persamaan.</li>
+            </ol>
+          </div>
+          <div class="mini-tool">
+            <h3>Tester kolinear 2D</h3>
+            <label>a = (<input id="colAx" type="number" value="2">, <input id="colAy" type="number" value="3">)</label>
+            <label>b = (<input id="colBx" type="number" value="6">, <input id="colBy" type="number" value="9">)</label>
+            <button class="tool-button" id="checkColinear" type="button">Cek</button>
+            <p id="colinearResult" class="result-box"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="proyeksi" class="learn-block">
+        <h2>Proyeksi: bayangan a di arah b</h2>
+        <div class="formula-strip">
+          <span>Proyeksi skalar bertanda = (a · b)/|b|</span>
+          <span>Panjang proyeksi = |a · b|/|b|</span>
+          <span>Proyeksi vektor = ((a · b)/|b|²)b</span>
+        </div>
+        <p>Ingat kata “pada”. Proyeksi a pada b berarti penyebut dan arah proyeksi memakai b.</p>
+      </section>
+
+      <section id="cek" class="learn-block">
+        <h2>Cek cepat vektor</h2>
+        <div class="check-grid">
+          <label><input type="checkbox"> Sudut ABC memakai BA dan BC.</label>
+          <label><input type="checkbox"> Vektor satuan memakai penyebut panjang penuh.</label>
+          <label><input type="checkbox"> Kolinear dicek dengan rasio komponen.</label>
+          <label><input type="checkbox"> Proyeksi a pada b memakai |b|.</label>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

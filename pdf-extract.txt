@@ -1,0 +1,840 @@
+
+==========================================================================================
+Latihan Trigonometri I.pdf | pages=1
+
+--- PAGE 1 chars=1480 ---
+Latihan Trigonometri I 
+1. Hitunglah 
+tan2 30°.sin2 60°+tan2 60° cos2 30°
+sin 30°.cos 60° =  …. 
+2. Hitunglah 
+sin2 60°.sin2 45°+cos2 60° cos2 45°
+tan 30°.tan 60° =  …. 
+3. Nilai dari sin240° + sin225° + cos315° adalah .... 
+4. Nilai dari cos 150° + sin45° +
+1
+2 cot(−330°) adalah .... 
+5. Nilai dari tan(−45°) + sin120° + cos225° − cos30° adalah .... 
+6. Nilai dari 
+sin 150°+ sin 30°+cos 330°
+tan 45°+ cos 210° =  …. 
+7. Nilai dari 
+sin 150°+ sin 120°
+cos 210°− cos 300° =  …. 
+8. Nilai dari 
+sin 270°.cos 135°.tan 135°
+sin 150°.cos 225° =  …. 
+9. Nilai dari 
+cos 105°.tan 225°
+sin 15°.sin 285° =  …. 
+10. Diketahui sin𝐴 =
+4
+5 dan sin𝐵 =
+5
+13. Jika sudut 𝐴 dan 𝐵 lancip, tentukan nilai dari 
+sin(𝐴 + 𝐵). 
+11. Diketahui sin𝐴 =
+5
+13 dan cos𝐵 =
+3
+5. Jika sudut 𝐴 dan 𝐵 lancip, tentukan nilai dari 
+sin(𝐴 + 𝐵) dan sin(𝐴 − 𝐵). 
+12. Diketahui tan𝑃 =
+3
+4 dan tan𝑄 =
+7
+24. Jika sudut 𝑃 dan 𝑄 lancip, tentukan nilai dari 
+sin(𝑃 + 𝑄) dan sin(𝑃 − 𝑄). 
+13. Diketahui cos𝐴 =
+4
+5 dan cos𝐵 =
+3
+5. Jika sudut 𝐴 dan 𝐵 lancip, tentukan nilai dari 
+cos(𝐴 − 𝐵). 
+14. Diketahui cos𝛼 =
+3
+5 dan cos𝛽 =
+12
+13. Jika sudut 𝛼 dan 𝛽 lancip, tentukan nilai dari 
+cos(𝛼 + 𝛽) dan cos(𝛼 − 𝛽). 
+15. Diketahui tan𝑥 = −
+3
+4 dan tan𝑦 =
+15
+8 . Jika sudut 𝑥 tumpul dan 𝑦 lancip, tentukan nilai 
+dari cos(𝑥 + 𝑦) dan cos(𝑥 − 𝑦). 
+16. Diketahui 2 cos(𝑥 +
+𝜋
+4) = cos(𝑥 −
+𝜋
+4). Tentukan nilai dari tan𝑥. 
+17. Diketahui cos𝐴 =
+5
+13 dan sin𝐵 =
+4
+5. Jika sudut 𝐴 dan 𝐵 lancip, tentukan nilai dari 
+tan(𝐴 − 𝐵) dan tan(𝐴 + 𝐵) 
+
+==========================================================================================
+Latihan vektor IV.pdf | pages=1
+
+--- PAGE 1 chars=1365 ---
+Latihan proyeksi vektor 
+1. Tentukanlah proyeksi Skalar pada vektor 𝑝⃗ = 𝑖⃗ + 2𝑗⃗ − 2𝑘⃗⃗ pada 𝑞⃗ = 3𝑖⃗ − 2𝑗⃗ + 6𝑘⃗⃗ . 
+2. Tentukanlah proyeksi vektor 𝑎⃗ = (1, 2, 3) pada 𝑏⃗⃗ = (12, −4, 3). 
+3. Jika diketahui vektor 𝑎⃗ = (1, 1, 2) dan  𝑏⃗⃗ = (4, −12, 6), tentukanlah: 
+a. Proyeksi skalar 𝑎⃗  pada 𝑏⃗⃗. 
+b. Proyeksi skalar 𝑏⃗⃗ pada 𝑎⃗   
+c. Proyeksi vektor 𝑎⃗  pada 𝑏⃗⃗. 
+d. Proyeksi vektor 𝑏⃗⃗ pada 𝑎⃗ .  
+4. Diketahui 𝑎⃗ = −2𝑖⃗ + 𝑗⃗ + 𝑘⃗⃗, 𝑏⃗⃗ = 𝑖⃗ + 5𝑗⃗ dan 𝑐⃗ = 4𝑖⃗ + 4𝑗⃗ − 2𝑘⃗⃗. Tentukan proyeksi vektor 
+3𝑎⃗ − 2𝑏⃗⃗ pada 𝑐⃗. 
+5. Diketahui vektor 𝑎⃗ = −3𝑖⃗ + 4𝑗⃗ + 𝑥𝑘⃗⃗, dan 𝑏⃗⃗ = 2𝑖⃗ + 3𝑗⃗ − 6𝑘⃗⃗. Jika panjang proyeksi 𝑎⃗  
+pada 𝑏⃗⃗ adalah 6, maka nilai dari 𝑥 adalah ... 
+6. Diketahui 𝑎⃗ = 6𝑖⃗ − 𝑗⃗ + 5𝑘⃗⃗, 𝑏⃗⃗ = 3𝑖⃗ − 𝑗⃗ + 𝑚𝑘⃗⃗ dan 𝑐⃗ merupakan proyeksi vektor 𝑎⃗  pada 
+vektor 𝑏⃗⃗. Jika 
+2
+5 |𝑏⃗⃗| = |𝑐⃗|, maka tentukan nilai 𝑚. 
+7. Seorang pendaki gunung sedang mendaki gunung yang curam. Dia bergerak dengan 
+vektor sejauh 10 𝑚 ke atas lereng gunung yang memiliki sudut kemiringan 30° terhadap 
+bidang horizontal. Berdasarkan informasi tersebut, berilah tanda centang pada kolom 
+benar dan salah untuk setiap pernyataan berikut ini. 
+Pernyataan Benar Salah 
+Panjang proyeksi vektor terhadap bidang horizontal adalah 5√3 𝑚   
+Panjang proyeksi vektor terhadap lereng adalah 20 𝑚   
+Jarak h orizontal yang ditempuh pendaki setelah 5 detik adalah 
+25√3 𝑚 
+  
+ 
+
+==========================================================================================
+Latihan Trigonometri III+ (2).pdf | pages=1
+
+--- PAGE 1 chars=789 ---
+Latihan Trigonometri III 
+Persamaan trigonometri 
+1. Hitunglah nilai dari trigonometri berikut 
+a. sin −225° 
+b. cos 690° 
+c. tan 870° 
+d. cot −225° 
+e. sec 1.140° 
+f. csc −1.500° 
+ 
+2. Tentukan penyelesaian dari persamaan trigonometri berikut untuk 0° ≤ 𝑥 ≤ 360° 
+a. sin 𝑥 =
+1
+2 √3 
+b. 2 cos 𝑥 = −√2 
+c. 3 tan 𝑥 = √3 
+d. 2 sin 𝑥 cos 𝑥 − √3 sin 𝑥 = 0 
+e. 2 cos2 𝑥 + cos 𝑥 = 1 
+f. tan 𝑥 = − tan 40° 
+g. tan(2𝑥 + 10°) = cot(3𝑥 − 15°) 
+h. sin2 𝑥 − 1 = 0  
+i. sin 2𝑥 − cos 𝑥 = 0 
+ 
+3. Jika diketahui 𝑥1 dan 𝑥2 merupakan penyelesaian dari persamaan 2 cos2 𝑥 + 3 cos 𝑥 −
+2 = 0 Tentukan nilai dari 𝑥1
+2 − 𝑥2
+2. 
+ 
+4. Tentukan penyelesaian dari persamaan trigonometri berikut untuk 0° ≤ 𝑥 ≤ 360° 
+a. sin 𝑥 + cos 𝑥 = √2 
+b. √3 cos 𝑥 + sin 𝑥 = 1 
+c. cos 𝑥 − √3 sin 𝑥 = 1 
+d. √3 sin 𝑥 + √2 cos 𝑥 = 2 
+
+==========================================================================================
+Latihan Fungsi I.pdf | pages=5
+
+--- PAGE 1 chars=1381 ---
+Latihan Fungsi (tipe TKA) 
+1. Diketahui fungsi 𝑓(𝑥) = 2 sin 𝑥. Fungsi tersebut akan digambarkan grafiknya pada 
+koordinat kartesius. Berdasarkan informasi tersebut, tentukan Benar atau Salah untuk 
+setiap pernyataan berikut. 
+Pernyataan Benar Salah 
+Periode grafik fungsi 𝑓(𝑥) adalah 2𝜋   
+Nilai maksimum fungsi 𝑓(𝑥) adalah 2.   
+Amplitudo grafik fungsi 𝑓(𝑥) adalah 2.   
+ 
+2. Diketahui fungsi 𝑓(𝑥) = 3 cos 𝑥 + 2. Daerah hasil fungsi tersebut adalah .... 
+A. {𝑦| − 5 ≤ 𝑦 < 1, 𝑦 ∈ ℝ} 
+B. {𝑦| − 5 ≤ 𝑦 ≤ 1, 𝑦 ∈ ℝ} 
+C. {𝑦| − 1 ≤ 𝑦 ≤ 5, 𝑦 ∈ ℝ} 
+D. {𝑦| − 1 ≤ 𝑦 < 5, 𝑦 ∈ ℝ} 
+E. {𝑦|1 ≤ 𝑦 ≤ 5, 𝑦 ∈ ℝ} 
+ 
+3. Perhatikan gambar fungsi trigonometri berikut 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Persamaan fungsi grafik pada gambar adalah .... 
+A. 𝑓(𝑥) = sin(𝑥 −
+𝜋
+12) 
+B. 𝑓(𝑥) = sin 3 (𝑥 −
+𝜋
+12) 
+C. 𝑓(𝑥) = sin 3 (𝑥 +
+𝜋
+12) 
+D. 𝑓(𝑥) = 3 sin (𝑥 −
+𝜋
+12) 
+E. 𝑓(𝑥) = 3 sin (𝑥 +
+𝜋
+12) 
+ 
+4. Sebuah pelampung laut digunakan untuk memantau tinggi gelombang di perairan pesisir. 
+Ketinggian pelampung tersebut naik -turun secara periodik mengikuti irama gelombang 
+laut. Posisi pelampung diukur terhadap permukaan laut rata -rata. Setelah dilakukan 
+pengamatan, diperoleh bahwa tinggi pelampung (dalam meter) terhadap permukaan laut 
+rata-rata dalam waktu 𝑡 menit dapat dimodelkan dengan fungsi berikut.  
+ℎ(𝑡) = 2 sin 𝜋𝑡
+6  
+Berdasarkan informasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan 
+berikut. 
+
+
+--- PAGE 2 chars=776 ---
+Pernyataan Benar Salah 
+Amplitudo gerakan pelampung air adalah 2 meter   
+Ketinggian pelampung pada menit ke -9 adalah 2 meter di atas 
+permukaan laut rata-rata 
+  
+Waktu yang dibutuhkan pelampung untuk menyelesaikan satu 
+siklus penuh adalah 12 menit 
+  
+ 
+5. Perhatikan grafik fungsi trigonometri berikut 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Berdasarkan informasi tersebut, tentukan Benar atau Salah untuk setiap pernyataan 
+berikut. 
+Pernyataan Benar Salah 
+Amplitudo grafik fungsi pada gambar adalah 2   
+Nilai minimum grafik fungsi pada gambar adalah 2   
+Daerah hasil grafik fungsi pada gambar adalah 
+ {𝑦| − 2 ≤ 𝑦 ≤ 2, 𝑦 ∈ ℝ} 
+  
+ 
+6. Daerah hasil fungsi 𝑓(𝑥) = −3 cos 4𝑥 + 1 adalah .... 
+A. {𝑦|2 ≤ 𝑦 < 4, 𝑦 ∈ ℝ} 
+B. {𝑦| − 2 < 𝑦 < 4, 𝑦 ∈ ℝ} 
+C. {𝑦| − 2 ≤ 𝑦 ≤ 4, 𝑦 ∈ ℝ} 
+  
+
+
+--- PAGE 3 chars=1417 ---
+D. {𝑦| − 4 ≤ 𝑦 ≤ 2, 𝑦 ∈ ℝ} 
+E. {𝑦| − 4 < 𝑦 < 2, 𝑦 ∈ ℝ} 
+ 
+7. Diketahui fungsi 𝑦 = 3 sin(3𝑥 + 30°) untuk 0° ≤ 𝑥 ≤ 360°. Berdasarkan informasi 
+tersebut, beri tanda centang ( √ ) pada kotak untuk setiap pernyataan berikut yang benar. 
+(Jawaban benar bisa lebih dari satu) 
+□ Nilai maksimum fungsi adalah 3. 
+□ Nilai maksimum hanya dicapai saat 𝑥 = 130° 
+□ Nilai minimum fungsi adalah -3 
+□ Nilai minimum hanya dicapai saat 𝑥 = 200° 
+□ Salah satu titik potong grafik fungsi tersebut dengan sumbu 𝑋 adalah (50°, 0) 
+ 
+8. Diketahui fungsi 𝑦 = 5 + 2 cos(3𝑥 +
+𝜋
+6) untuk 0 ≤ 𝑥 ≤ 2𝜋. Berdasarkan informasi 
+tersebut, beri tanda centang (√) pad a kolom Benar atau Salah untuk setiap pernyataan 
+berikut. 
+Pernyataan Benar Salah 
+Grafik 𝑦 = 5 + 2 cos (3𝑥 +
+𝜋
+6) adalah hasil pergeseran grafik 
+𝑦 = 2 cos (3𝑥 +
+𝜋
+6) ke atas sejauh 5 satuan. 
+  
+Grafik 𝑦 = 5 + 2 cos (3𝑥 +
+𝜋
+6) adalah hasil pergeseran grafik 
+𝑦 = 5 + 2 cos(3𝑥) ke kiri sejauh 
+𝜋
+6 satuan 
+  
+Nilai maksimum fungsi tersebut adalah 7   
+ 
+9. Perhatikan grafik fungsi berikut 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Berdasarkan grafik tersebut, beri tanda centang ( √ ) pada kotak untuk setiap pernyataan 
+berikut yang benar. (Jawaban benar bisa lebih dari satu) 
+□ Periode grafik fungsi tersebut adalah 2𝜋. 
+□ Grafik merupakan pergeseran ke atas sejauh 1 satuan dan fungsi 𝑦 = tan 𝑥 
+□ Grafik memotong sumbu 𝑋 di (
+𝜋
+2 , 0) 
+□ Persamaan grafik tersebut adalah 𝑦 = 1 + tan 𝑥 
+
+
+--- PAGE 4 chars=1912 ---
+□ Titik potong grafik tersebut terhadap sumbu 𝑌 adalah (0,1) 
+ 
+10. Daerah asal fungsi 𝑓(𝑥) =
+𝑥+5
+𝑥2−𝑥−6 adalah .... 
+ 
+ 
+11. Diketahui fungsi 𝑓(𝑥) =
+𝑥2−4
+𝑥+3 . Berdasarkan informasi tersebut, beri tanda centang ( √ ) 
+pada kotak untuk setiap pernyataan berikut yang benar. (Jawaban benar bisa lebih dari 
+satu) 
+□ Asimtot vertikal fungsi 𝑓(𝑥) adalah 𝑥 = 3. 
+□ Asimtot horizontal fungsi 𝑓(𝑥) adalah 𝑦 = 3. 
+□ Asimtot vertikal fungsi 𝑓(𝑥) adalah 𝑥 = −3 
+□ Asimtot horizontal fungsi 𝑓(𝑥) adalah 𝑦 = −3 
+□ Asimtot miring fungsi 𝑓(𝑥) adalah 𝑦 = 𝑥 − 3 
+ 
+12. Diketahui fungsi 𝑓(𝑥) =
+𝑥
+𝑥+1. Berdasarkan informasi tersebut, beri tanda centang ( √ ) pada 
+kotak untuk setiap pernyataan berikut yang benar. (Jawaban benar bisa lebih dari satu) 
+□ Asimtot vertikal fungsi 𝑓(𝑥) adalah 𝑥 = 1 
+□ Asimtot vertikal fungsi 𝑓(𝑥) adalah 𝑥 = −1 
+□ Asimtot miring fungsi 𝑓(𝑥) adalah 𝑦 = 𝑥 + 1 
+□ Asimtot horizontal fungsi 𝑓(𝑥) adalah 𝑦 = 1 
+□ Asimtot horizontal fungsi 𝑓(𝑥) adalah 𝑦 = −1 
+ 
+13. Diketahui 𝑓(𝑥) =
+3
+𝑥2−3𝑥+2. Tentukan pernyataan berikut yang berdasarkan fungsi 
+tersebut! (Jawaban benar lebih dari satu) 
+□ Fungsi 𝑓(𝑥) memiliki domain {𝑥|𝑥 ≠ 1 𝑑𝑎𝑛 𝑥 ≠ 2, 𝑥 ∈ ℝ} 
+□ Fungsi 𝑓(𝑥) memiliki range {𝑦| − 12 ≤ 𝑦 < 0, 𝑦 ∈ ℝ} 
+□ Fungsi 𝑓(𝑥) terdefinisi untuk semua bilangan real. 
+□ Fungsi 𝑓(𝑥) memiliki domain {𝑥|1 ≤ 𝑥 ≤ 2, 𝑥 ∈ ℝ} 
+□ Fungsi 𝑓(𝑥) memiliki range {𝑦|𝑦 ≤ −12 𝑎𝑡𝑎𝑢 𝑦 > 0, 𝑦 ∈ ℝ} 
+ 
+14. Diketahui fungsi 𝑓(𝑥) = 2√𝑥 − 1. Berdasarkan informasi tersebut, beri tanda centang (√) 
+pada kolom Benar atau Salah untuk setiap pernyataan berikut. 
+Pernyataan Benar Salah 
+Daerah asal fungsi 𝑓(𝑥) adalah {𝑥|𝑥 ≥ 1, 𝑥 ∈ ℝ}   
+Daerah hasil fungsi 𝑓(𝑥) adalah {𝑦|𝑦 ≥ −1, 𝑦 ∈ ℝ}   
+Fungsi 𝑓(𝑥) tidak terdefinisi untuk nilai 𝑥 = 0   
+ 
+15. Diketahui 𝑓(𝑥) = √3𝑥 − 2. Pilihlah pernyataan yang benar terkait nilai 𝑓(𝑥)! (jawaban 
+benar bisa lebih dari satu) 
+□ 𝑓(1) + 𝑓(2) = 3 
+□ 𝑓(2) − 𝑓(6) = 2 
+□ 𝑓(6) − 𝑓(1) = 3 
+□ 𝑓(9) + 𝑓(2) = −3 
+
+--- PAGE 5 chars=113 ---
+□ 𝑓(6) − 𝑓(9) = −1 
+ 
+16. Diketahui 𝑓(𝑥) = √
+1
+𝑥2+7𝑥+10. Agar terdefinisi, nilai 𝑥 yang memenuhi adalah .... 
+ 
+ 
+
+==========================================================================================
+Latihan fungsi II .pdf | pages=7
+
+--- PAGE 1 chars=821 ---
+Latihan fungsi II 
+1. Perhatikan grafik fungsi berikut 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Berdasarkan grafik tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Grafik fungsi 𝑓(𝑥) monoton naik   
+Nilai 𝑎 yang memenuhi fungsi 𝑓(𝑥) adalah 2   
+Grafik fungsi pada gambar adalah 𝑓(𝑥) = 3𝑥+1   
+ 
+2. Diketahui fungsi 𝑓(𝑥) = −22𝑥−1. Jika fungsi tersebut digambar grafiknya pada koordinat 
+kartesius, tentukan Benar atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Grafik fungsi 𝑓(𝑥) monoton naik   
+Grafik fungsi 𝑓(𝑥) monoton turun   
+Grafik fungsi 𝑓(𝑥) melalui titik (1,-2)   
+ 
+3. Fungsi 𝑓 didefinisikan dengan 𝑓(𝑥) = 3𝑥+2. Nilai 𝑘 yang memenuhi 𝑓(𝑘) = 1 adalah .... 
+A. -2 
+B. -1 
+C. 0 
+D. 1 
+E. 2 
+ 
+4. Perhatikan grafik fungsi berikut. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+𝑓(𝑥) = −𝑎𝑥 
+
+--- PAGE 2 chars=1914 ---
+Berdasarkan grafik tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Nilai 𝑎 yang memenuhi fungsi 𝑓(𝑥) adalah 𝑎 < 0   
+Nilai 𝑎 yang memenuhi fungsi 𝑓(𝑥) adalah 2   
+Nilai 𝑎 yang memenuhi fungsi 𝑓(𝑥) adalah 𝑎 > 0   
+ 
+5. Diketahui fungsi 𝑓(𝑥) = 2𝑥−4. Tentukan pernyataan berikut yang benar berdasarkan 
+fungsi tersebut! Jawaban benar lebih dari satu. 
+□ Nilai 𝑓(𝑥) untuk 𝑥 = 2 adalah 
+1
+4. 
+□ Nilai 𝑓(𝑥) untuk 𝑥 = 4 adalah 1. 
+□ Nilai 𝑓(𝑥) untuk 𝑥 = 2 adalah 4 
+□ Nilai 𝑓(𝑥) untuk 𝑥 = 3 adalah 
+1
+2 
+□ Nilai 𝑓(𝑥) untuk 𝑥 = 4 adalah 0 
+ 
+6. Diketahui 𝑓(𝑥) = −
+1
+3 . 3𝑥−1 + 1. Pilihlah pernyataan yang benar terkait daerah asal 
+(domain) dan daerah hasil (range) dari fungsi 𝑓(𝑥)! Jawaban benar lebih dari satu. 
+□ Domain 𝑓(𝑥) adalah {𝑥|𝑥 ∈ ℝ} 
+□ Range 𝑓(𝑥) adalah {𝑦|𝑦 < 1, 𝑦 ∈ ℝ} 
+□ Range 𝑓(𝑥) adalah {𝑦|𝑦 ∈ ℝ} 
+□ Domain 𝑓(𝑥) adalah {𝑥| < 1, 𝑥 ∈ ℝ} 
+□ Range 𝑓(𝑥) adalah {𝑦|𝑦 > 1, 𝑦 ∈ ℝ} 
+ 
+7. Sebuah laboratorium sedang mempelajari peluruhan Iodium -131. Data menunjukkan 
+bahwa peluruhan Iodium-131 dapat dimodelkan dengan fungsi berikut. 
+𝑁(𝑡) = 𝑁0. 2−𝑡
+8 
+𝑁(𝑡)  : jumlah zat yang tersisa (gram) 
+𝑁0   : jumlah awal zat (gram) 
+𝑡  : waktu peluruhan (hari) 
+Dari pengamatan yang berlangsung, diperoleh data bahwa setelah 16 hari tesisa 16 gram 
+Iodium-131. Jumlah awal zat iodium-131 sebelum peluruhan dimulai adalah .... 
+A. 32 gram 
+B. 64 gram 
+C. 80 gram 
+D. 128 gram 
+E. 512 gram 
+ 
+8. Diketahui data poulasi ikan di suatu danau dimodelkan oleh fungsi berikut. 
+𝑃(𝑡) = 100 × 2𝑡 
+Dengan 𝑃(𝑡) adalah populasi ikan pada tahun ke -𝑡 dari data terakhir dan 𝑡 adalah waktu 
+dalam tahun (𝑡 ≥ 0). Berdasarkan grafik tersebut, tentukan Benar atau Salah untuk setiap 
+pernyataan berikut! 
+Pernyataan Benar Salah 
+Populasi ikan pada tahun ke-3 adalah 800 ekor   
+Populasi ikan pada tahun ke-5 lebih dari 10.000 ekor   
+Populasi ikan pada tahun ke-7 kurang dari 12.000 ekor   
+ 
+
+--- PAGE 3 chars=994 ---
+9. Diketahui 𝑓(𝑥) = log(𝑥 − 1)2 . Nilai 𝑓(2) − 𝑓(5) adalah .... 
+A. -2 
+B. -1 
+C. 0 
+D. 1 
+E. 2 
+ 
+10. Diketahi fungsi 𝑓(𝑥) = log(𝑥 − 1)𝑎 . Berdasarkan informasi tersebut, tentukan Benar 
+atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Grafik fungsi 𝑓(𝑥) memiliki asimtot 𝑥 = 1   
+Grafik fungsi 𝑓(𝑥) monoton naik jika 𝑎 > 1   
+Grafik fungsi 𝑓(𝑥) monoton turun jika 0 < 𝑎 < 1   
+ 
+11. Diketahui fungsi 𝑓(𝑥) = log(3𝑥 − 5)5 . Berdasarkan informasi tersebut, tentukan Benar 
+atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Nilai 𝑓(𝑥) = 0 untuk 𝑥 = 2   
+Nilai 𝑓(𝑥) = 2 untuk 𝑥 = 5   
+Nilai 𝑓(𝑥) = 2 untuk 𝑥 = 10   
+ 
+12. Perhatikan grafik fungsi berikut. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Berdasarkan grafik tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Fungsi 𝑓(𝑥) memiliki nilai 𝑓(2) = 3   
+Nilai 𝑎 yang memenuhi fungsi 𝑓(𝑥) adalah 2.   
+Nilai 𝑏 yang memenuhi fungsi 𝑓(𝑥) adalah 2.   
+ 
+𝑓(𝑥) = log 𝑏𝑥𝑎 + 1 
+
+--- PAGE 4 chars=2297 ---
+13. Diketahui 𝑓(𝑥) = log(3𝑥 + 1)3 . Berdasarkan bentuk fungsi 𝑓(𝑥) tersebut, tentukan 
+Benar atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Daerah asal fungsi 𝑓(𝑥) adalah {𝑥|𝑥 > −
+1
+3 , 𝑥 ∈ ℝ}   
+Daerah hasil fungsi 𝑓(𝑥) adalah {𝑦|𝑦 ∈ ℝ}   
+Asismtot grafik fungsi 𝑓(𝑥) adalah 𝑥 =
+1
+3   
+ 
+14. Skala suatu pH larutan kimia dinyatakan dengan 
+𝑝𝐻 = −𝑙𝑜𝑔[𝐻+] 
+[𝐻+] adalah konsentrasi ion hidrogen dalam larutan (dalam mol/L) 
+Berdasarkan informasi tersebut, tentukan pernyataan berikut yang benar! Jawaban benar 
+bisa lebih dari satu. 
+□ Jika diketahui [𝐻+] = 10−6, nilai pH larutan adalah 10. 
+□ Jika diketahui [𝐻+] = 10−3, nilai pH larutan adalah 3. 
+□ Jika diketahui [𝐻+] = 10−10, nilai pH larutan adalah 11. 
+□ Jika pH = 5, maka nilai [𝐻+] = 10−5. 
+□ Jika pH = 7, maka nilai [𝐻+] = 10−3. 
+  
+15. Dalam sebuah penelitian, hubungan antara jumlah mikroorganisme 𝑁(𝑡) (dalam juta) dan 
+waktu 𝑡 (dalam hari) sejak limbah organik ditimbun di tempat pembuangan dapat 
+dimodelkan dengan fungsi berikut. 
+𝑁(𝑡) = 2. log⁡(𝑡 + 1) 
+Berdasarkan informasi tersebut, tentukan pernyataan berikut yang benar! Jawaban benar 
+bisa lebih dari satu. 
+□ Fungsi 𝑁(𝑡) tidak terdefinisi jika 𝑡 < 0 
+□ Ada lebih dari 2.000.000 mikroorganisme dalam waktu 9 hari 
+□ Banyak mikroorganisme dalam waktu 9 hari adalah 2.000.000 
+□ Pertumbuhan mikroorganisme bersifat linier dari waktu ke waktu. 
+□ Jumlah mikroorganisme bertambah paling cepat pada hari-hari awal. 
+ 
+16. Sebuah perusahaan teknologi sedang mengembangkan produk chip komputer pintar. Chip 
+tersebut akan menyus utkan ukuran data yang disimpan. Ukuran data awal 𝐴0 akan 
+dikompresi mengikuti fungsi berikut. 
+𝐴(𝑡) = 𝐴0 × 1
+log(𝑡 + 1)2  
+Dengan 𝐴(𝑡) menyatakan ukuran data dalam MB setelah 𝑡 menit pemrosesan. Tentukan 
+pernyataan berikut yang benar berdasarkan informasi tersebut! Jawaban benar lebih dari 
+satu. 
+□ Fungsi kompresi 𝐴(𝑡) menunjukkan bahwa setiap menit, ukuran data akan dibagi dua. 
+□ Jika ukuran data awal adalah 100 MB dan diproses selama 3 menit, ukuran data 
+akhirnya akan menjadi 50 MB 
+□ Kecepatan kompresi chip ini konstan, artinya setiap menit ukuran data akan berkurang 
+sebesar jumlah yang sama. 
+□ Untuk mengurangi data menjadi seperempatnya dari ukuran aslinya, chip tersebut 
+membutuhkan waktu pemrosesan 15 menit. 
+
+--- PAGE 5 chars=1280 ---
+□ Jika ukuran data awal adalah 200 MB, dibutuhkan waktu lebih dari 5 menit untuk 
+menompresnya mnjdai kurang dari 100 MB. 
+ 
+17. Pilihlah pernyataan berikut yang benar terkait karakteristik grafik fun gsi 𝑓(𝑥) = |𝑥|! 
+Jawaban benar lebih dari satu. 
+□ Grafik fungsi 𝑓(𝑥) = |𝑥| simetris terhadap sumbu 𝑥 
+□ Grafik fungsi 𝑓(𝑥) = |𝑥| simetris terhadap sumbu 𝑦 
+□ Grafik fungsi 𝑓(𝑥) = |𝑥| monoton naik untuk (0, ∞) 
+□ Grafik fungsi 𝑓(𝑥) = |𝑥| monoton naik untuk (−∞, 0) 
+□ Grafik fungsi 𝑓(𝑥) = |𝑥| monoton turun untuk (−∞, 0) 
+ 
+18. Perhatikan grafik fungsi berikut ini. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Tentukan pernyataan berikut yang benar berdasarkan grafik fungsi tersebut! Jawaban 
+benar bisa lebih dari satu. 
+□ Titik potong grafik fungsi dengan sumbu 𝑥 adalah (1,0) dan (-1,0) 
+□ Titik potong grafik fungsi dengan sumbu 𝑦 adalah (1,0) 
+□ Grafik fungsi memiliki puncak di titik (0,1) 
+□ Grafik fungsi simetris terhadap sumbu 𝑥 
+□ Grafik fungsi simetris terhadap sumbu 𝑦 
+ 
+19. Perhatikan grafik fungsi berikut ini  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Berdasarkan grafik tersebut, tentukan Benar atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Grafik fungsi 𝑓(𝑥) adalah 𝑓(𝑥) = |3 − 𝑥|   
+Grafik fungsi 𝑓(𝑥) monoton turun untuk (−∞, 3)   
+Grafik fungsi 𝑓(𝑥) monoton naik untuk (3, ∞)   
+
+
+--- PAGE 6 chars=2053 ---
+ 
+20. Diketahui fungsi 𝑓(𝑥) = 5|𝑥|. Jika fungsi 𝑓(𝑥) digambarkan pada koordinat kartesius, 
+tentukan nilai Benar atau Salah untuk setiap pernyataan berikut! 
+Pernyataan Benar Salah 
+Grafik fungsi 𝑓(𝑥) simetrsi terhadap sumbu 𝑥   
+Grafik fungsi 𝑓(𝑥) monoton naik untuk (−∞, 0)   
+Ordinat dari titik perpotongan antara grafik fungsi  𝑓(𝑥) dengan 
+sumbu 𝑦 adalah 0 
+  
+ 
+21. Diketahui fungsi 𝑓(𝑥) = −2|3𝑥 − 4|. Pilihlah p ernyataan berikut ini terkait n ilai dari 
+fungsi 𝑓(𝑥)! Jawaban benar bisa lebih dari satu. 
+□ 𝑓(−2) = 20 
+□ 𝑓(−1) = −14 
+□ 𝑓(0) = −8 
+□ 𝑓(1) = −2 
+□ 𝑓(2) = 4 
+ 
+22. Dketahui fungsi 𝑓(𝑥) = 2|3𝑥 − 1| + 1. Tentukan pernyataan berikut yang benar terkait 
+fungsi 𝑓(𝑥)! Jawaban benar bisa lebih dari satu. 
+□ Fungsi 𝑓(𝑥) memiliki nilai minimum 0. 
+□ Fungsi 𝑓(𝑥) tidak terdefinisi untuk 𝑥 < 0. 
+□ Daerah asal fungsi 𝑓(𝑥) adalah {𝑥|𝑥 ∈ ℝ} 
+□ Daerah hasil fungsi 𝑓(𝑥) adalah {𝑦|𝑦 ≥ 1, 𝑦 ∈ ℝ} 
+□ Fungsi 𝑓(𝑥) memiliki daerah hasil semua bilangan real. 
+ 
+23. Suatu jembatan terbuat dari bahan logam yang akan memuai jika suhu disekitarnya naik. 
+Perubahan panjang jembatan (∆𝐿) dari panjang awala akibat peruba han suhu (𝑇) 
+dimodelkan dengan fungsi berikut. 
+∆𝐿 = 0,01 × |𝑇 − 25| 
+Dengan 𝑇 dalam derajat celcius. Untuk menjaga keamanan, jembatan tidak bol eh 
+mengalami perubahan panjang (∆𝐿) lebih dari 0,15 meter dari panjang idealnya. Pilihlah 
+pernyataan yang benar terkait kondisi keamanan jembatan tersebut! Jawaban lebih dari 
+satu. 
+□ Perubahan panjang jembatan akan menjadi 0,15 meter jika suhu mencapai 10°𝐶 atau 
+40°𝐶. 
+□ Jembatan akan aman jika suhu berada di antara 10°𝐶 dan 40°𝐶. 
+□ Jika suhu 15°𝐶, perubahan panjang jembatan akan menjadi 0,1 meter. 
+□ Perubahan panjang jembatan akan sama untuk suhu 20°𝐶 dan 35°𝐶. 
+□ Jika suhu 45°𝐶 jembatan masih aman. 
+ 
+1. Untuk 𝑎 dan 𝑏 anggota himpunan bilangan bulat, diberikan fungsi berikut. 
+𝑓(𝑥) = {(𝑎 + 2)𝑥 − 12 + 𝑏,⁡⁡⁡⁡⁡⁡⁡𝑗𝑖𝑘𝑎⁡𝑥 ≤ 4
+(𝑎 + 1)𝑥 + 𝑏 − 3, 𝑗𝑖𝑘𝑎⁡𝑥 > 4⁡ 
+Jika 𝑓(−5) = −33 dan 𝑓(5) = 21, berilah tanda centang (√) pada kolom Benar atau 
+Salah pada setiap pernyataan berikut. 
+
+--- PAGE 7 chars=655 ---
+Pernyataan Benar Salah 
+Nilai 𝑎 = 3   
+Nilai 𝑎 + 𝑏 = 8   
+Nilai 𝑓(−10) + 𝑓(1) = −53   
+ 
+2. Diketahui fungsi 𝑓: ℝ ⟶ ℝ didefinisikan oleh 
+𝑓(𝑥) = {𝑎𝑥 + (𝑏 − 1),⁡⁡⁡⁡⁡⁡⁡⁡⁡⁡⁡⁡⁡⁡⁡⁡𝐽𝑖𝑘𝑎⁡𝑥 ≥ 1
+(𝑎 − 1)𝑥 + (𝑏 − 4),⁡⁡⁡𝐽𝑖𝑘𝑎⁡𝑥 < 1 
+Jika 𝑓(1) = 4 dan 𝑓(−2) = 3, maka nilai dari 𝑓(2) = ⁡ …. 
+A. -6 
+B. -5 
+C. 2 
+D. 4 
+E. 6 
+ 
+3. Diketahui fungsi 𝑓: ℝ ⟶ ℝ didefinisikan oleh 
+𝑓(𝑥) = { 𝑥2 + 3,⁡⁡⁡⁡⁡⁡⁡𝑢𝑛𝑡𝑢𝑘⁡𝑥⁡𝑏𝑒𝑟𝑛𝑖𝑙𝑎𝑖⁡𝑔𝑎𝑛𝑗𝑖𝑙
+4𝑥 − 1, 𝑢𝑛𝑡𝑢𝑘⁡𝑥⁡⁡𝑏𝑒𝑟𝑛𝑖𝑙𝑎𝑖⁡𝑔𝑒𝑛𝑎𝑝 
+Berdasarkan informasi di atas berilah tanda centang (√) pada k olom Benar atau Salah 
+pada setiap pernyataan berikut. 
+ Benar Salah 
+Nilai dari 𝑓(7) − 𝑓(4) = 47   
+Nilai 𝑓(𝑓(2)) = 52   
+Nilai 𝑓 (𝑓(𝑓(2))) = 228   
+ 
+
+==========================================================================================
+Latihan Limit fungsi 1.pdf | pages=2
+
+--- PAGE 1 chars=1296 ---
+Latihan Limit fungsi (bentuk taktentu) 
+1. Nilai dari lim
+𝑥→−3
+𝑥2−𝑥−16
+𝑥2+𝑥−6  adalah .... 
+ 
+2. Nilai dari lim
+𝑥→5
+2𝑥2−50
+𝑥2+5𝑥−50 adalah .... 
+ 
+3. Nilai dari lim
+𝑥→−5
+2𝑥2+7𝑥−15
+𝑥2+𝑥−20  adalah .... 
+ 
+4. Nilai dari lim
+𝑥→1
+5
+5𝑥2+4𝑥+1
+25𝑥2−1  adalah .... 
+5. Tentukan nilai  lim
+𝑥→2
+(
+2𝑥2−8
+𝑥−2 +
+𝑥2−2𝑥
+2𝑥−4 ) = ... 
+6. Tentukan nilai  lim
+𝑥→2
+(
+1
+2−𝑥 −
+12
+8−𝑥3) = ... 
+ 
+7. Nilai dari lim
+𝑥→4
+𝑥2−16
+√𝑥−2  adalah .... 
+8. Nilai dari lim
+𝑥→4
+4𝑥2−16𝑥
+4−2√𝑥  adalah .... 
+ 
+9. Nilai dari lim
+𝑥→4
+𝑥2−4𝑥−12
+√𝑥+10−4  adalah .... 
+ 
+10. Jika lim
+𝑥→−2
+𝑥2+𝑎𝑥+10
+3𝑥2+𝑏𝑥+8 = −
+3
+2 , maka nilai 𝑎 + 𝑏 adalah .... 
+11. Jika lim
+𝑥→−2
+𝑥2+𝑎𝑥+𝑏
+𝑥2−5𝑥+6 = 4 , maka nilai 𝑎 + 𝑏 adalah .... 
+12. Jika diketahui lim
+𝑥→8
+ 
+𝑥2−11𝑥+𝑎
+𝑥2−2𝑏𝑥−16 =
+1
+2, maka nilai dari 
+𝑎
+𝑏 adalah .... 
+13. Diketahui 𝑙𝑖𝑚
+𝑥→3
+𝑥2+𝑎𝑥−15
+𝑥2−𝑥+𝑏 = 4.  Tentukan nilai 3𝑎 + 2𝑏 ! 
+14. Diketahui 𝑙𝑖𝑚
+𝑥→−3
+𝑥2+𝑥−𝑎
+𝑥2+𝑏𝑥+6 = 5.  Tentukan nilai 2𝑎 + 3𝑏 ! 
+15. Jika nilai 𝑙𝑖𝑚
+𝑥→1
+𝐺(𝑥)
+𝑥−1 = 5, maka nilai dari 𝑙𝑖𝑚
+𝑥→1
+𝐺(𝑥)
+2𝑥−1−√𝑥2−3𝑥+3 adalah ... 
+16. Jika nilai lim
+𝑥→1
+𝐻(𝑥)
+𝑥−1 = 30, maka nilai dari 𝑙𝑖𝑚
+𝑥→1
+𝐻(𝑥)
+√2−𝑥−√2𝑥−1 adalah ... 
+17. Jika nilai 𝑙𝑖𝑚
+𝑥→−2
+𝐻(𝑥)
+𝑥+2 = 20, maka nilai dari 𝑙𝑖𝑚
+𝑥→−2
+𝐻(𝑥)
+√𝑥+2−√5𝑥+10 adalah .... 
+18. Diketahui lim
+𝑥→5
+ (𝑓(𝑥) + 𝑔(𝑥)) = 21 dan lim
+𝑥→5
+ (𝑓(𝑥) − 2𝑔(𝑥)) = −6. Tentukanlah nilai 
+lim
+𝑥→5
+ 𝑓(𝑥). 𝑔(𝑥) ! 
+
+--- PAGE 2 chars=493 ---
+19. Nilai dari lim
+𝑥→∞
+3𝑥2−4𝑥−1
+2𝑥2+4𝑥−5 adalah .... 
+20. Nilai dari lim
+𝑥→∞
+𝑥2−𝑥−16
+5−3𝑥−2𝑥2 adalah .... 
+21. Nilai dari lim
+𝑥→∞
+(√𝑥 + 5 − √𝑥 + 3)√4𝑥 + 7 adalah .... 
+22. Nilai dari lim
+𝑥→∞
+(√𝑥 + 4 − √𝑥 − 2)√𝑥 + 2 adalah .... 
+23. Nilai dari lim
+𝑥→∞
+(√4𝑥2 − 5𝑥 + 1 − √4𝑥2 + 2 𝑥 − 3) adalah .... 
+24. Nilai dari lim
+𝑥→∞
+(√9𝑥2 − 18𝑥 + 5 − √9𝑥2 − 12 𝑥 − 5) adalah .... 
+25. Nilai dari lim
+𝑥→∞
+(√4𝑥2 − 16𝑥 − 20 − 2𝑥 − 3 adalah .... 
+ 
+26. Nilai dari lim
+𝑥→∞
+(√9𝑥2 − 6𝑥 − 1 − 3𝑥 + 2 adalah .... 
+ 

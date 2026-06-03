@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Trigonometri - PAS Math Lab XI</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="trigonometri">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">∑</span><span>PAS Math Lab XI</span></a>
+    <nav class="top-nav" aria-label="Navigasi bab">
+      <a href="vektor.html">Vektor</a>
+      <a class="active" href="trigonometri.html">Trigonometri</a>
+      <a href="fungsi.html">Fungsi</a>
+      <a href="limit.html">Limit</a>
+      <a href="soal.html">Bank Soal</a>
+    </nav>
+  </header>
+
+  <main class="lesson-layout">
+    <aside class="lesson-sidebar">
+      <a href="#unit">Lingkaran</a>
+      <a href="#segitiga">Segitiga</a>
+      <a href="#persamaan">Persamaan</a>
+      <a href="#volume">Volume</a>
+      <a href="#cek">Cek cepat</a>
+    </aside>
+
+    <section class="lesson-content">
+      <div class="page-head">
+        <p class="eyebrow">Bab 2</p>
+        <h1>Trigonometri: sudut itu gerak melingkar, bukan daftar hafalan.</h1>
+        <p>Di sini kamu bisa lihat kenapa tanda sin, cos, dan tan berubah per kuadran.</p>
+      </div>
+
+      <section id="unit" class="learn-block split-block">
+        <div>
+          <p class="eyebrow">Unit circle</p>
+          <h2>Geser sudut, lihat koordinatnya</h2>
+          <p>Pada lingkaran satuan, titik sudut θ punya koordinat (cos θ, sin θ). Garis miring segitiga bernilai 1.</p>
+          <label class="wide-slider">θ = <span id="angleLabel">45°</span>
+            <input id="angleSlider" type="range" min="0" max="360" value="45">
+          </label>
+          <div class="readout-grid" id="trigReadout"></div>
+        </div>
+        <div class="canvas-panel">
+          <canvas id="trigCanvas" width="680" height="520"></canvas>
+        </div>
+      </section>
+
+      <section id="segitiga" class="learn-block split-block reverse">
+        <div class="canvas-panel">
+          <canvas id="triangleCanvas" width="680" height="440"></canvas>
+        </div>
+        <div>
+          <p class="eyebrow">Segitiga dan luas</p>
+          <h2>Dua sisi + sudut apit = luas</h2>
+          <p class="math-line">L = ½ab sin C</p>
+          <div class="control-grid">
+            <label>sisi a <input id="sideA" type="range" min="2" max="12" value="7"></label>
+            <label>sisi b <input id="sideB" type="range" min="2" max="12" value="9"></label>
+            <label>sudut C <input id="angleC" type="range" min="10" max="160" value="50"></label>
+          </div>
+          <p id="areaReadout" class="result-box"></p>
+        </div>
+      </section>
+
+      <section id="persamaan" class="learn-block">
+        <h2>Template persamaan trigonometri</h2>
+        <div class="formula-table">
+          <div><strong>sin x = sin α</strong><span>x = α atau x = 180° − α</span></div>
+          <div><strong>cos x = cos α</strong><span>x = α atau x = 360° − α</span></div>
+          <div><strong>tan x = tan α</strong><span>x = α + 180°k</span></div>
+          <div><strong>a sin x + b cos x = c</strong><span>ubah ke R sin(x + α), dengan R = √(a²+b²)</span></div>
+        </div>
+        <div class="mini-tool">
+          <h3>Solver cepat 0° ≤ x ≤ 360°</h3>
+          <div class="inline-controls">
+            <select id="trigType" aria-label="Jenis persamaan">
+              <option value="sin">sin x = nilai</option>
+              <option value="cos">cos x = nilai</option>
+              <option value="tan">tan x = nilai</option>
+            </select>
+            <select id="trigValue" aria-label="Nilai trig">
+              <option value="0">0</option>
+              <option value="0.5">1/2</option>
+              <option value="-0.5">−1/2</option>
+              <option value="0.707106781">√2/2</option>
+              <option value="-0.707106781">−√2/2</option>
+              <option value="0.866025404">√3/2</option>
+              <option value="-0.866025404">−√3/2</option>
+              <option value="1">1</option>
+              <option value="-1">−1</option>
+            </select>
+            <button class="tool-button" id="solveTrig" type="button">Cari x</button>
+          </div>
+          <p id="trigSolveResult" class="result-box"></p>
+        </div>
+      </section>
+
+      <section id="volume" class="learn-block">
+        <h2>Volume dengan luasan trigonometri</h2>
+        <ol class="clean-list">
+          <li>Identifikasi bangun ruang: prisma atau limas.</li>
+          <li>Cari luas alas. Jika alas segitiga dengan dua sisi dan sudut apit, pakai L = ½ab sin C.</li>
+          <li>Prisma: V = L<sub>alas</sub> × tinggi. Limas: V = ⅓L<sub>alas</sub> × tinggi.</li>
+          <li>Pastikan sudut yang dipakai benar-benar sudut apit.</li>
+        </ol>
+      </section>
+
+      <section id="cek" class="learn-block">
+        <h2>Cek cepat trigonometri</h2>
+        <div class="check-grid">
+          <label><input type="checkbox"> Sudut besar/negatif sudah direduksi.</label>
+          <label><input type="checkbox"> Tanda kuadran sudah benar.</label>
+          <label><input type="checkbox"> Tan memakai periode 180°, bukan 360°.</label>
+          <label><input type="checkbox"> Tidak membagi dengan sin x atau cos x yang mungkin nol.</label>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

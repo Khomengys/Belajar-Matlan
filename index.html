@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PAS Math Lab XI</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="PAS Math Lab home">
+      <span class="brand-mark">∑</span>
+      <span>PAS Math Lab XI</span>
+    </a>
+    <nav class="top-nav" aria-label="Navigasi bab">
+      <a href="vektor.html">Vektor</a>
+      <a href="trigonometri.html">Trigonometri</a>
+      <a href="fungsi.html">Fungsi</a>
+      <a href="limit.html">Limit</a>
+      <a href="soal.html">Bank Soal</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Kisi-kisi PAS / ASAT Matematika Lanjut XI</p>
+        <h1>Belajar rumusnya lewat gerak, gambar, dan pola.</h1>
+        <p>
+          Website ini memecah materi jadi halaman terpisah supaya kamu bisa fokus:
+          vektor, trigonometri, fungsi, dan limit. Rumus ditulis dengan simbol
+          matematika yang enak dibaca, bukan kode mentah.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-link" href="vektor.html">Mulai dari Vektor</a>
+          <a class="ghost-link" href="limit.html">Lihat konsep Limit</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Visual grafik dan vektor">
+        <canvas id="homeCanvas" width="720" height="520"></canvas>
+      </div>
+    </section>
+
+    <section class="section-wrap">
+      <div class="section-title">
+        <p class="eyebrow">Peta belajar</p>
+        <h2>Empat ruang latihan, satu tujuan: bisa ngerjain bank soal sendiri.</h2>
+      </div>
+      <div class="chapter-grid">
+        <a class="chapter-card vektor" href="vektor.html">
+          <span class="chapter-kicker">7 soal</span>
+          <h3>Vektor</h3>
+          <p>Operasi komponen, titik, kolinear, dot product, sudut, dan proyeksi.</p>
+          <span class="card-cta">Masuk lab vektor →</span>
+        </a>
+        <a class="chapter-card trig" href="trigonometri.html">
+          <span class="chapter-kicker">5 soal</span>
+          <h3>Trigonometri</h3>
+          <p>Kuadran, sudut istimewa, persamaan trig, segitiga, dan volume.</p>
+          <span class="card-cta">Masuk lab trig →</span>
+        </a>
+        <a class="chapter-card fungsi" href="fungsi.html">
+          <span class="chapter-kicker">13 soal</span>
+          <h3>Fungsi</h3>
+          <p>Domain, rasional, irasional, eksponen, logaritma, mutlak, dan sepotong.</p>
+          <span class="card-cta">Masuk lab fungsi →</span>
+        </a>
+        <a class="chapter-card limit" href="limit.html">
+          <span class="chapter-kicker">15 soal</span>
+          <h3>Limit</h3>
+          <p>Intuisi mendekati, kontinu, lubang grafik, faktorisasi, dan tak hingga.</p>
+          <span class="card-cta">Masuk lab limit →</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="quick-sheet section-wrap compact-band">
+      <div>
+        <p class="eyebrow">Formula sheet</p>
+        <h2>Simbol yang dipakai</h2>
+      </div>
+      <div class="formula-grid">
+        <div class="formula-chip">|a| = √(a₁² + a₂² + a₃²)</div>
+        <div class="formula-chip">a · b = |a||b| cos θ</div>
+        <div class="formula-chip">sin² θ + cos² θ = 1</div>
+        <div class="formula-chip">L = ½ab sin C</div>
+        <div class="formula-chip">lim<sub>x→a</sub> f(x) = L</div>
+        <div class="formula-chip">P = (nA + mB)/(m+n)</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

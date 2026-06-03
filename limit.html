@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab Limit - PAS Math Lab XI</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body data-page="limit">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">∑</span><span>PAS Math Lab XI</span></a>
+    <nav class="top-nav" aria-label="Navigasi bab">
+      <a href="vektor.html">Vektor</a>
+      <a href="trigonometri.html">Trigonometri</a>
+      <a href="fungsi.html">Fungsi</a>
+      <a class="active" href="limit.html">Limit</a>
+      <a href="soal.html">Bank Soal</a>
+    </nav>
+  </header>
+
+  <main class="lesson-layout">
+    <aside class="lesson-sidebar">
+      <a href="#intuisi">Intuisi</a>
+      <a href="#hole">Lubang</a>
+      <a href="#jump">Kiri kanan</a>
+      <a href="#teknik">Teknik</a>
+      <a href="#takhingga">Tak hingga</a>
+    </aside>
+
+    <section class="lesson-content">
+      <div class="page-head">
+        <p class="eyebrow">Bab 4</p>
+        <h1>Limit: yang penting bukan titiknya, tapi arah mendekatinya.</h1>
+        <p>Limit menjawab: “nilai f(x) mendekati apa saat x mendekati suatu angka?”</p>
+      </div>
+
+      <section id="intuisi" class="learn-block split-block">
+        <div>
+          <p class="eyebrow">Limit sense</p>
+          <h2>Geser x mendekati titik target</h2>
+          <p class="math-line">lim<sub>x→1</sub> (x²−1)/(x−1) = 2</p>
+          <p>Di x=1, rumus asli menghasilkan 0/0. Tetapi untuk x yang mendekati 1, grafiknya mendekati y=2.</p>
+          <label class="wide-slider">x = <span id="limitXLabel">0.70</span>
+            <input id="limitX" type="range" min="-120" max="320" value="70">
+          </label>
+          <p id="limitReadout" class="result-box"></p>
+        </div>
+        <div class="canvas-panel">
+          <canvas id="limitCanvas" width="680" height="520"></canvas>
+        </div>
+      </section>
+
+      <section id="hole" class="learn-block">
+        <h2>Kenapa 0/0 harus difaktorkan?</h2>
+        <div class="two-col">
+          <div>
+            <p class="math-line">(x²−1)/(x−1) = ((x−1)(x+1))/(x−1)</p>
+            <p>Faktor (x−1) membuat rumus asli tidak boleh dipakai tepat di x=1. Setelah dicoret, kita melihat pola yang didekati: y=x+1. Jadi limitnya 2, meskipun f(1) tidak ada.</p>
+          </div>
+          <div class="mini-tool">
+            <h3>Tabel mendekati x=1</h3>
+            <div id="approachTable" class="approach-table"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="jump" class="learn-block split-block reverse">
+        <div class="canvas-panel">
+          <canvas id="jumpCanvas" width="680" height="430"></canvas>
+        </div>
+        <div>
+          <p class="eyebrow">Limit kiri dan kanan</p>
+          <h2>Kalau mendekati dari kiri dan kanan beda, limit dua arah tidak ada</h2>
+          <p class="math-line">f(x)=1 untuk x&lt;0, dan f(x)=3 untuk x≥0</p>
+          <p>Pada x=0, nilai fungsi ada, tetapi jalur kiri mendekati 1 dan jalur kanan mendekati 3.</p>
+        </div>
+      </section>
+
+      <section id="teknik" class="learn-block">
+        <h2>Template teknik limit</h2>
+        <div class="formula-table">
+          <div><strong>Substitusi langsung</strong><span>Jika hasil valid, selesai.</span></div>
+          <div><strong>0/0 aljabar</strong><span>Faktorkan, coret faktor, substitusi ulang.</span></div>
+          <div><strong>Akar</strong><span>Kalikan dengan sekawan.</span></div>
+          <div><strong>Pecahan dalam kurung</strong><span>Samakan penyebut dulu, baru sederhanakan.</span></div>
+          <div><strong>Parameter</strong><span>Gunakan syarat pembilang dan penyebut sama-sama nol, lalu cocokkan nilai limit.</span></div>
+        </div>
+      </section>
+
+      <section id="takhingga" class="learn-block split-block">
+        <div>
+          <p class="eyebrow">Tak hingga</p>
+          <h2>Rasional di tak hingga dilihat dari pangkat tertinggi</h2>
+          <p class="math-line">lim<sub>x→∞</sub> (3x²−4x−1)/(2x²+4x−5) = 3/2</p>
+          <p>Semakin besar x, suku x² paling mendominasi. Suku kecil makin tidak berpengaruh.</p>
+          <label class="wide-slider">x besar = <span id="inftyXLabel">10</span>
+            <input id="inftyX" type="range" min="2" max="100" value="10">
+          </label>
+          <p id="inftyReadout" class="result-box"></p>
+        </div>
+        <div class="canvas-panel">
+          <canvas id="inftyCanvas" width="680" height="430"></canvas>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

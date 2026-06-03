@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bank Soal - PAS Math Lab XI</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="soal-data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body data-page="soal">
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">∑</span><span>PAS Math Lab XI</span></a>
+    <nav class="top-nav" aria-label="Navigasi bab">
+      <a href="vektor.html">Vektor</a>
+      <a href="trigonometri.html">Trigonometri</a>
+      <a href="fungsi.html">Fungsi</a>
+      <a href="limit.html">Limit</a>
+      <a class="active" href="soal.html">Bank Soal</a>
+    </nav>
+  </header>
+
+  <main class="problem-page">
+    <section class="page-head problem-head">
+      <p class="eyebrow">Mode latihan bertahap</p>
+      <h1>Bank soal dari PDF kamu, dengan cara dibuka satu langkah demi satu.</h1>
+      <p>
+        Pilih sumber soal, tekan <strong>Lihat cara</strong>, lalu tekan <strong>Next</strong>
+        untuk membuka langkah berikutnya. Jawaban akhir baru muncul di langkah terakhir.
+      </p>
+    </section>
+
+    <section class="problem-toolbar" aria-label="Filter bank soal">
+      <div id="problemTabs" class="problem-tabs"></div>
+      <div class="problem-count" id="problemCount"></div>
+    </section>
+
+    <section id="problemBank" class="problem-bank" aria-live="polite"></section>
+  </main>
+</body>
+</html>
